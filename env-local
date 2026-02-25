@@ -1,0 +1,6 @@
+AZURE_ORG=harinathreddy0077 #<ORGNAME>
+AZURE_PROJECT=test #<PROJECTNAME>
+AZURE_PAT=<PAT-TOKEN>
+AZURE_GITHUB_CONNECTION_ID=<GITHUB SERVICE CONNNECTION ID> #create a service connection for github. It will generate the ID
+
+GITHUB_REPO_URL=https://github.com/Harinathreddy0077/item-manager
